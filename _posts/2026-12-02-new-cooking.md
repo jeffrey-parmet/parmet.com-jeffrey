@@ -7,7 +7,7 @@ I made some Cajun food recently (as I do, being from New Orleans). I was working
 
 We both reached into our toolkits for all of the elements we had heard about for cooking greens:
 - Simmer a turkey neck or some ham for a while in advance
-- Wash the greens (we couldn’t find collared and ended up with some really enormous chard, shoutout to friend number three for processing it all)
+- Wash the greens (we couldn’t find collard and ended up with some really enormous chard, shoutout to friend number three for processing it all)
 - Sautee onion and garlic, of course
 - Add a splash of vinegar at the end
 
