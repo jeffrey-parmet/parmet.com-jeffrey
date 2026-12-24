@@ -9,6 +9,5 @@ defaults:
       layout: post
 exclude:
   - README.md
-  - charts
 collections:
   projects: {}
