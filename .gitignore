@@ -3,3 +3,6 @@
 .DS_Store
 _site/
 .jekyll-cache/
+charts/output/
+__pycache__/
+.venv/
