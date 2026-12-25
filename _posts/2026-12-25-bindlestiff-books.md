@@ -1,6 +1,6 @@
 ---
 title: Bindlestiff Books
-email_summary: We love a messy bookstore
+email_summary: I found a messy bookstore, and I'm pretty suspicious of it.
 ---
 
 Right next to the yoga studio I frequent there's a bookstore which has never been open in the mornings. The other day I took a discovery-walk (where I wander around until I end up somewhere interesting I haven't been before) and it was finally open!
