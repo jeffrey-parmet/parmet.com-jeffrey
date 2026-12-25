@@ -3,88 +3,58 @@ title: Paywalls might be good, actually
 email_summary: I won't be paywalling my site, but maybe more people should.
 ---
 
-One of my [documented concerns](https://parmet.com/jeffrey/writing/ai-policy.html) was, as it always is these days, AI. I was centered on how I would use it: how it would impact my creative work, whether I wanted to use AI outside of my job, and so on. I won't rehash where I landed. Instead, I want to draw attention to what I thinking about less: how AI would use my site in turn.
+One of my [chief concerns](https://parmet.com/jeffrey/writing/ai-policy.html) when I started this site was how I would use AI: whether it would build my site, whether I'd use it to research for my writing, etc. What I didn't put as much thought into, though, was how AI would use my site in turn.
 
-I'm concious that my site has possibly been scraped 1000s of times by bots already, it's part of existing on the internet. Any site that can be scraped and consumed by Megaoligarchy AI Corp. Inc., LLC will be, and I've been pretty attentive to whether my site shows up in AI summaries (it does, though Gemini unsurprisingly prefers to cite my LinkedIn).
+It's possible that my site has already been scraped 1000s of times—that's just part of being on the internet in 2026.  Any site that can be scraped and consumed by Megaoligarchy AI Corp. Inc., LLC will be. I did consider that when I started, and since my site went live I've been pretty attentive to whether my site shows up in AI summaries (it does, though Gemini prefers my LinkedIn).
 
-For people on the Internet who want to avoid [AI thievery](https://jskfellows.stanford.edu/theft-is-not-fair-use-474e11f0d063) or [retain site views](https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/) have a growing list of options:
-- Tech which programatically changes your text to AI-illegible fonts via [clever use of ligatures](https://shieldfont.org/white-paper/).
-- Disallowing via [robots.txt](https://developers.google.com/search/docs/crawling-indexing/robots/intro) (though the efficacy of that is... questionable).
-- Requiring authentication to access content, such as paywalls and logins.
-
-It's that last one which I've been turning over in my head, and not just because of the AI of it all. Many if not all of you reading this know I'm a regular listener to Gastropod, who recently published an episode about the effects of [AI on our food systems](https://gastropod.com/whats-ai-doing-to-our-food-a-tale-of-risky-recipes-fluctuating-grocery-prices-and-tinder-for-cows/). One of the aspects they covered was its impact on food blogs, which have suffered a huge hit in the age of AI summaries: the article I linked above re: site views showed that AI summaries cut website clicks by ~40%. A drop in clicks means a drop in site visits means a drop in ad revenue, which is the core of any free service on the internet. For all that ads suck, they're the only reason that we have free search engines (or anything free Google has ever made), that the internet supports blogs, or that we can all doomscroll til we drop.
-
-Removing your content from AI training and summaries via the first two methods I listed (among others) is only one part of the problem: Google's AI Overview now has 2.5 billion [monthly active users](https://blog.google/innovation-and-ai/sundar-pichai-io-2026/), which is a big number even if you assume many are accidental/incidental clicks. Gemini jumped from 400 million in 2025 to 900 million users in 2026. With so many people relying on AI to surface results, excluding yourself from [the emerging AEO market](https://www.optimizely.com/field-notes/articles/seo-vs-aeo) means you _will_ get fewer site visits and therefore less ad revenue.
-
-So if the goal is to make a living by writing on the internet or working for a site that historically drives revenue through the site view -> ad pipeline, what can you do in the face of AI overviews and AI-driven searches?
-
-AI companies aren't, as far as I was
-
-One option is to adapt to the AI wave. The other option is the return of our least favorite internet safeguard: the paywall. They're not mutually exclusive! But you do have to be intentional to take advantage of both.
-
-I'm not writing online to make money, so this analysis is driven by my curiosity. In a world where so much is motivated (directly or indirectly) by raw cash, the content we read changes shape to drive revenue. It's in our interest to understand how that's changing and what avenues exist to make an equitable internet for small and big creators alike.
+Of people who post online, I'm pretty fortunate in that I don't use it to make a living. The issue extends beyond the [AI thievery](https://jskfellows.stanford.edu/theft-is-not-fair-use-474e11f0d063): AI overviews are an existential crisis, too.
 
 
-## How are people riding the AEO/GEO wave without blocking AI?
+## The problem
 
-### What are AI companies doing?
+### A tiny primer on how ads work
 
-Most AI companies are not engaging on this issue: Google denies that AI is causing a decline in aggregate traffic to sites, even stating that AI Overviews send "higher-quality clicks" which lead to longer user engagement. That's despite a post on its own blog, which it quickly deleted, [showing the opposite](https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/).
+This is just to make sure we're on the same page!
 
-And with the advent of ads in AI search, a push to have ad revenue shared with the content AI presents has largely been met with rejection: OpenAI has [no plans](https://pressgazette.co.uk/platforms/openai-not-planning-to-share-advertising-revenue-with-publishers/) to share ad revenue.
+- Buying or selling ads is a mix of 1) how many people will see the ad space and 2) how valuable the people are to the ad buyer.
+- Each time someone sees an ad that's called an **impression**. For spaces with a lot of regular viewers (say, a popular YouTube channel or a major news outlet), you're going to see a lot of impressions because you have a lot of site visitors.
+- The value of an ad is quantiifed in what's called a **cost per mille**, or **CPM**. That's a dollar amount for how much the buyer pays (or the ad space's owner is paid) for each 1,000 impressions. Many, many factors go into this value but this can range dramatically from as low as $1 to the many hundreds of dollars.
 
-Perplexity, a medium-sized player, is the exception here. The company's AI-centered web browser [does split revenue](https://digiday.com/media/how-perplexity-new-revenue-model-works-according-to-its-head-of-publisher-partnerships/) from subscriptions and ads with participating publishers. Perplexity keeps 20% of all revenue, while the remaining 80% of what (at the time of publishing) comes out to be a $42.5 billion pool of revenue goes to participants based on three categories: direct visits from the browser, citations by the AI, and when content from a site is used to complete an AI-directed task.
+### So... existential threat how?
 
-### What are content publishers and site owners doing?
+Ads have driven everything free on the internet. Google revolutionized the search engine by using ads to drive revenue, which set the standard for free software. Drive, Docs, Gmail, YouTube, they're all free because Google makes money on ads.
 
-#### SEO, GEO, and AEO
+This setup is deeply threatened by AI overview and search. Pew Research [showed that](https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/) Google users are less likely to click on links when an AI summary appears. While Google denies it, they [accidentally published a blog](https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/) showing they know that site visits go down dramatically when the link is displayed through an AI overview. Less site visits means less impressions means less ad revenue.
 
-One of the big terms in web traffic right now is AEO (or GEO). Historically there has been a huge industry around Search Engine Optimization (SEO), where professionals would spend their time optimizing a website's content to push it further up in search engines' (primarily Google's) result feed. Attaining Google page one in your niche set of keywords is a huge win, and it remains so (since AI uses SEO as part of its citation prioritization).
+And AI search/overview adoption has grown:  Google's AI Overview now has 2.5 billion [monthly active users](https://blog.google/innovation-and-ai/sundar-pichai-io-2026/), and Gemini jumped from 400 million in 2025 to 900 million users in 2026.
 
-But SEO isn't enough anymore. The idea behind AEO (answer engine optimization) and GEO (generative engine optimization) is to affect how your content shows up in AI responses. This changes the focus from clicks to structured content with clear answers. The goal is to have AI cite the information more directly, which can lead to a higher proportion of citations and clicks but more importantly brand awareness.
+Boohoo, big tech makes a less enormous sum of money off of our data and site traffic. But it disproportionately impacts small sites, where each site view brings in a greater proportion of revenue. A favorite podcast of mine, Gastropod, recently covered this in an episode about the effects of [AI on our food systems](https://gastropod.com/whats-ai-doing-to-our-food-a-tale-of-risky-recipes-fluctuating-grocery-prices-and-tinder-for-cows/).
 
-Interestingly in my work the latter piece has created an interesting affect: while overall AI use to do political research is not that high, candidates have started beefing up their stated policy positions on their websites so that voters interested in particular issues can get direct results. 
+Even with revenue from sites like TikTok and YouTube whose revenue-sharing programs work differently, sites have been a vital source of income for full time content producers. As AI continues to grow as a share of search methods, this problem will compound (not to mention the uptick in slop sites and AI generated content cutting into sales to real people) and creators will become more dependent on social media revenue sharing.
 
-#### Collective licensing marketplaces
+## Some solutions
 
-Some organizations, such as The New York Times, have signed licensing deals with major AI corporations for access to their content as part of copyright lawsuit settlements. These deals pay from the scrapers to the scrapees. Though the payment is probably not substantial, any money is better than no money, I guess.
+For full time creators on the internet who want to stay afloat, a few options have emerged:
+- For writers, you can use tech with changes your text to AI-illegible fonts via [clever use of ligatures](https://shieldfont.org/white-paper/).
+- You can attempt to disallow bot scraping via a `robots.txt`, a little file which tells bots what they're allowed and not allowed to do (doesn't always stop them, though).
+- You can require authentication to access content, such as a login or a paywall.
 
-Small- and mid-sized sites have started emulating this behavior through coalitions like the [Internet Licensing Collective](https://internetcollective.org/), which offers AI companies a place to legally license billions of works and pays their participants per-use. This has achieved broad adoption: AP, The Atlantic, Reddit, Time, and even WebMD are members.
+The first option is relatively untested, and even the site I linked to has some serious flaws in its documentation of the problem. AI can take (costlier) screenshots and read those, or they can reverse engineer how the text is obfuscated and reconstruct the original text. Many tech workers are being paid hundreds of millions of dollars to work around these issues, so it's an arms race.
 
-#### Pay-per-crawl
+The second option is more of a suggestion than a requirement. Even if you caught OpenAI, say, red-handed in scraping your site, good luck suing a trillion dollar company.
 
-Similar to collective licensing, major infrastructure developers such as Cloudflare have [rolled out tools](https://blog.cloudflare.com/introducing-pay-per-crawl/) which let their users block AI crawlers or charge them a fee to access data.
+So that leaves us the third option, paywalls. They hide content entirely, and you can decide what level of information to offer outside of your wall so that AI can still present you to others without stealing all of your content.
 
-The usual setup here is that some summary information is available for free while deeper content is locked behind pay-per-crawl or other AI blocks.
+### Why paywalls are the best option, if you're trying to make a living
 
-#### Driving owned audiences
+Paywalls are not all **pay**walls: you can manipulate the cost of the wall and when it takes effect. Maybe if you're trying to grow/sustain you do lots of free posts, a low paywall after that. If you're trying to make a living you can invert those: fewer free posts and a higher paywall.
 
-An "owned audience" is a group that you (as a publisher) have direct access to through notification channels not owned by search. For anyone who got an email when I posted this, you are part of my owned audience! :)
+If you're trying to make a living and protect against AI thievery, a flexible paywall is the best structure. You can control the information available for scraping and block access to anything else.
 
-This provides a more consistent form of readership and site views, which helps stabilize revenue from ads.
+## Ok, and?
 
-## Paywalls?
+I won't be making anyone log in to read my work, let alone pay for it. I could understand a `many free article` + `low-cost paywall` approach if I had high readership and this website cost me a lot to host, but I don't and it doesn't. I'd prefr to work a day job. But societally, I value that individuals can sustain a grassroots community solo, instead of being beholden to a patron (corporate or philanthropic).
 
-All of these ideas exist on a spectrum, from most available (and therefore most vulnereable) to most gated (and therefore least user-friendly). On the far end of the spectrum is the paywall, which promises an ad-free experience in exchanged for some form of payment.
+In fact, I'd rather pay for access than deal with ads, especially on recipe blogger sites that refresh while I'm looking at the ingredients list.
 
-The first major media paywall launched in 1995, by the [Wall Street Journal](https://thehistoryoftheweb.com/its-time-to-pay-the-meter/). Various other sites added limited paid content, but for the first ~20 years of the world wide web, paid content was the exception. As the internet developed, it became more common to meter free access: you get X free articles per period, and then you have to subscribe to see more.
-
-This model was largely used by print media who migrated to digital, though in the last 15 years it's become far more common for other media sites.
-
-Let's consider the revenue model for a second to get us all on the same page. This is all a combination of two numbers: the volume of site visits and the amount of money per site visit. In ad jargon these are called impressions and "cost per mille," respectively. Cost per mille is how much you're paid (or are paying, if you're buying an ad) per 1,000 impressions. If you're curious about this let me know and I'll get into it.
-- In a free model, you get many impressions and are usually paid a small CPM (say, $1-$40 depending on how in-demand your ad spots are).
-- In a paywalled model you get fewer impressions, but each one pays a sizable subscription fee.
-
-So in a world where you're getting far fewer impression because of AI search, it suddenly looks much more viable to move towards a paywalled model, if not to adopt it outright. Especially if you're good at moving a free page view to an owned model, you can create a healthier revenue stream which consists of a far more dedicated audience.
-
-There's some evidence that, while paywalls drive away the vast majority of potential readers, they are effective at driving revenue:
-- [A study found](https://news.nd.edu/news/subscription-required-newspaper-paywalls-scatter-most-readers-but-provide-surprising-value/) that when readers encounter a paywall, they are 84x more likely to subscribe to a site than those who do not encounter one.
-- Though a [Pew study](https://www.pewresearch.org/short-reads/2025/06/24/few-americans-pay-for-news-when-they-encounter-paywalls/) found that only 1% of users pay for access to a site when they hit a paywall, 17% of US adults pay for news (and that fraction rises among older, more Democratic, and more highly-educated audiences). Not to mention that the 1% case could still drive more revenue than a completely free model.
-
-## Ok, that's a lot of words
-
-Three of the avenues I researched to write this piece stuck out to me: Perplexity's revenue share model, pay-per-crawl, and collective licensing. Each of these three feels like a pretty elegant solution, and they can all work together as levers to balance AI access and revenue needs.
-
-But as it stands, I've softened my theoretical dislike of paywalls a bit. Making money on the internet is absurdly hard work, and low-effort content is often rewarded just as much or more than high-effort content. I won't begrudge somebody who's built a strong, dedicated audience from paywalling. Doesn't mean I'll pay, though!
-
-P.S. check out [this article](https://www.researchgate.net/publication/404264856_Science_Behind_a_Paywall_Restricted_Access_Limits_the_Promise_of_Artificial_Intelligence) which argues that AI should get __more__ access to literature. Food for thought, for sure.
+P.S. check out [this article](https://www.researchgate.net/publication/404264856_Science_Behind_a_Paywall_Restricted_Access_Limits_the_Promise_of_Artificial_Intelligence) which argues that AI should get __more__ access to literature.
